@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Verdellet Automobiles, achat, vente et accompagnement automobile en Savoie. Découvrez nos services et contactez-nous.">
+  <meta name="theme-color" content="#111318">
+  <title>Verdellet Automobiles | L'automobile en toute confiance</title>
+  <style>
+    :root{--ink:#17191f;--muted:#69707d;--red:#c52c36;--paper:#f6f6f4;--line:#e6e6e3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:78px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.13);position:absolute;z-index:2;top:0;left:0;right:0;color:#fff}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}
+    .mark{width:38px;height:38px;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;font-size:17px;font-weight:900;color:#fff}
+    .brand small{display:block;font-size:9px;letter-spacing:.24em;color:#c9cbd0;font-weight:600;margin-top:-3px}
+    .links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:650}.links a:hover{color:#ffb6ba}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:var(--red);color:white;border-radius:3px;font-size:13px;font-weight:750;letter-spacing:.02em;transition:.2s}
+    .btn:hover{background:#a91f29;transform:translateY(-1px)}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.55)}
+    .hero{min-height:690px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(12,14,18,.91),rgba(12,14,18,.62) 52%,rgba(12,14,18,.2)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;padding:130px 0 90px}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:.25em;text-transform:uppercase;color:#ff9da4;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:34px;height:2px;background:var(--red)}
+    h1{font-size:clamp(42px,6.2vw,76px);line-height:1.03;letter-spacing:-.045em;max-width:740px;margin:22px 0}.hero p{font-size:18px;color:#d9dbe0;max-width:560px;margin:0 0 30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:62px;padding-top:20px;border-top:1px solid rgba(255,255,255,.24);display:flex;gap:35px;flex-wrap:wrap;color:#d3d5da;font-size:12px}.hero-note strong{color:#fff;font-size:15px;display:block}
+    section{padding:92px 0}.section-top{max-width:650px;margin-bottom:42px}.kicker{color:var(--red);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.035em;line-height:1.12;margin:12px 0 16px}.lead{font-size:16px;color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{border:1px solid var(--line);padding:30px 27px;min-height:230px;background:#fff}.num{font-size:12px;color:var(--red);font-weight:800;letter-spacing:.12em}.service h3{font-size:20px;margin:24px 0 9px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .band{background:var(--paper)}.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.photo{min-height:420px;background:linear-gradient(0deg,rgba(0,0,0,.2),transparent),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85') center/cover;border-radius:2px}
+    .ticks{list-style:none;padding:0;margin:26px 0 30px}.ticks li{padding:11px 0 11px 29px;position:relative;border-bottom:1px solid #e3e3df;color:#454b55;font-size:14px}.ticks li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:900}
+    .contact{background:#15171d;color:#fff}.contact .lead{color:#c3c6ce}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact-card{border:1px solid #393c44;padding:28px}.contact-card span{display:block;color:#aeb2bb;font-size:11px;text-transform:uppercase;letter-spacing:.16em;margin-bottom:5px}.contact-card a{font-size:21px;font-weight:750}.contact-card p{color:#c3c6ce;font-size:14px}
+    footer{background:#101116;color:#aeb2bb;padding:24px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer strong{color:#fff}
+    @media(max-width:760px){header{height:68px}.links{display:none}.hero{min-height:650px}.hero-note{gap:20px}.services{grid-template-columns:1fr}.split,.contact-grid{grid-template-columns:1fr;gap:32px}.photo{min-height:280px}section{padding:68px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#accueil"><span class="mark">V</span><span>VERDELLET<small>AUTOMOBILES</small></span></a>
+  <nav class="links"><a href="#services">Nos services</a><a href="#engagements">Nos engagements</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Nous contacter</a>
+</div></header>
+<main>
+  <section class="hero" id="accueil"><div class="wrap">
+    <div class="eyebrow">Votre partenaire automobile en Savoie</div>
+    <h1>L'automobile,<br>en toute confiance.</h1>
+    <p>Achat, vente et accompagnement automobile : un interlocuteur de proximité pour vous aider à avancer sereinement dans votre projet.</p>
+    <div class="actions"><a class="btn" href="#contact">Parlons de votre projet</a><a class="btn outline" href="#services">Découvrir nos services</a></div>
+    <div class="hero-note"><div><strong>Proximité</strong>Un accompagnement local</div><div><strong>Transparence</strong>Des échanges clairs</div><div><strong>Simplicité</strong>Un suivi personnalisé</div></div>
+  </div></section>
+  <section id="services"><div class="wrap">
+    <div class="section-top"><div class="kicker">Nos solutions</div><h2>Un service automobile pensé autour de vous.</h2><p class="lead">Que vous souhaitiez changer de véhicule ou être accompagné dans une vente, nous étudions votre besoin avec attention.</p></div>
+    <div class="services">
+      <article class="service"><div class="num">01 / ACHAT & VENTE</div><h3>Véhicules d'occasion</h3><p>Une sélection de véhicules d'occasion et un accompagnement clair, de la prise de contact jusqu'à la remise des clés.</p></article>
+      <article class="service"><div class="num">02 / MANDAT</div><h3>Vendre avec un accompagnement</h3><p>Vous souhaitez vendre votre voiture ? Étudions ensemble une solution de commercialisation adaptée à votre situation.</p></article>
+      <article class="service"><div class="num">03 / CONSEIL</div><h3>Conseil automobile</h3><p>Un échange personnalisé pour mieux définir votre recherche, préparer votre vente ou étudier votre prochain véhicule.</p></article>
+    </div>
+  </div></section>
+  <section class="band" id="engagements"><div class="wrap split">
+    <div class="photo" role="img" aria-label="Automobile sportive photographiée de trois quarts"></div>
+    <div><div class="kicker">L'esprit Verdellet Automobiles</div><h2>Du sérieux, de la proximité et du concret.</h2><p class="lead">Chaque projet automobile mérite des informations compréhensibles et un suivi attentif. Notre priorité : vous apporter un service professionnel, sans complication inutile.</p>
+      <ul class="ticks"><li>Un interlocuteur identifié</li><li>Des informations présentées avec transparence</li><li>Un accompagnement adapté à votre projet</li><li>Une présence locale en Savoie</li></ul>
+      <a class="btn" href="#contact">Échanger avec nous</a>
+    </div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap contact-grid">
+    <div><div class="kicker">Contact</div><h2>Votre prochain projet commence ici.</h2><p class="lead">Une question, une recherche de véhicule ou un projet de vente ? Contactez Verdellet Automobiles.</p></div>
+    <div class="contact-card"><span>Téléphone</span><a href="tel:+33612200706">06 12 20 07 06</a><p>Vous pouvez également nous écrire par e-mail.</p><span>E-mail</span><a href="mailto:verdellet.automobiles@gmail.com" style="font-size:17px">verdellet.automobiles@gmail.com</a><p>Zone d'activité : Savoie et alentours.</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>VERDELLET AUTOMOBILES</strong> · Achat & vente automobile</div><div>© <span id="year">2026</span> Verdellet Automobiles. Tous droits réservés.</div></div></footer>
+</body>
+</html>
