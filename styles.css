@@ -12,3 +12,12 @@
 .mandate-cta{background:#f5f5f6;border-top:1px solid #e7e7e9;padding:52px 24px 46px;text-align:center}.mandate-cta>p{max-width:720px;margin:0 auto 22px;font-size:18px;line-height:1.5;color:#4e5056}.mandate-cta-actions{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}.mandate-phone{font-size:18px;font-weight:800;color:#202228;text-decoration:none;padding:13px 20px;border:1px solid #d2d3d6;border-radius:30px}.mandate-cta .mandate-small{font-size:14px;color:#777;margin-top:22px;margin-bottom:0}.mandate-local{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:22px;color:#555;font-size:15px}.mandate-local strong{color:#202228}
 @media(max-width:900px){.mandate-step-grid{grid-template-columns:repeat(2,1fr)}.mandate-benefits{grid-template-columns:1fr;gap:28px;max-width:760px}}
 @media(max-width:700px){.mandate-hero{min-height:390px;padding:42px 22px;background-position:58% center}.mandate-hero h1{font-size:40px}.mandate-hero p{font-size:18px}.mandate-intro{padding:42px 22px 36px}.mandate-intro p{font-size:17px}.mandate-steps{padding:38px 16px 42px}.mandate-step-grid{grid-template-columns:1fr}.mandate-step{padding:20px}.mandate-benefits{padding:42px 22px}.benefits-card{padding:27px 22px}.mandate-cta{padding:42px 22px}.mandate-cta>p{font-size:16px}.mandate-local{flex-direction:column;align-items:center;gap:6px;text-align:center}.mandate-page .topbar{height:auto;min-height:94px}.mandate-page .top-actions .about-pill{display:none}}
+
+/* Formulaire de contact sur la page Mandat */
+.mandate-contact-section{background:#f5f5f6;border-top:1px solid #e7e7e9;padding:52px 24px 44px;text-align:center}
+.mandate-contact-intro{max-width:760px;margin:0 auto 28px}
+.mandate-contact-intro h2{font-size:clamp(29px,3.5vw,40px);line-height:1.08;margin:9px 0 14px;font-weight:900}
+.mandate-contact-intro p{font-size:18px;line-height:1.5;color:#4e5056;margin:0}
+.mandate-contact-panel{width:100%;max-width:540px;margin:0 auto;text-align:left}
+.mandate-contact-section>.mandate-small{max-width:700px;margin:22px auto 0;font-size:14px;color:#777;line-height:1.45}
+@media(max-width:700px){.mandate-contact-section{padding:40px 18px}.mandate-contact-intro p{font-size:16px}}
