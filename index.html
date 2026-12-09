@@ -18,7 +18,7 @@
 <article class="service-card"><img class="service-photo" src="assets/mandat.jpg" alt="Poignée de main symbolisant un accord"><div class="round-icon">🤝</div><div class="card-copy"><h2>Mandat automobile</h2><p>Confiez-nous la vente de votre voiture en toute sérénité.</p><a href="#contact">En savoir plus &nbsp;➜</a></div></article>
 <article class="service-card"><img class="service-photo" src="assets/location.jpg" alt="Clés de voiture"><div class="round-icon">🗝</div><div class="card-copy"><h2>Location de véhicules</h2><p>Louez facilement grâce à notre partenariat Getaround.</p><a href="#contact">Découvrir la location &nbsp;➜</a></div></article>
 </div><aside class="contact-panel" id="contact"><div class="contact-heading"><div class="speed-icon">◴</div><h2>Contactez-nous<br><strong>très rapidement !</strong></h2><p>Remplissez ce formulaire,<br>nous vous répondons dans les plus brefs délais.</p></div>
-<form id="contact-form" name="contact-verdellet" method="POST" action="https://formsubmit.co/ajax/verdellet.automobiles@outlook.com"><input type="hidden" name="_subject" value="Nouvelle demande depuis le site Verdellet Automobiles"><input type="hidden" name="_next" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/merci.html"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/"><input type="text" name="_honey" style="display:none"><p class="hidden"><label>Ne pas remplir <input name="bot-field"></label></p>
+<form id="contact-form" name="contact-verdellet" method="POST" action="https://formsubmit.co/verdellet.automobiles@outlook.com"><input type="hidden" name="_subject" value="Nouvelle demande depuis le site Verdellet Automobiles"><input type="hidden" name="_next" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/merci.html"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/"><input type="text" name="_honey" style="display:none"><p class="hidden"><label>Ne pas remplir <input name="bot-field"></label></p>
 <label class="field"><span>♟</span><input name="nom" type="text" placeholder="Votre nom*" autocomplete="name" required aria-label="Votre nom"></label>
 <label class="field"><span>☎</span><input name="telephone" type="tel" placeholder="Votre téléphone*" autocomplete="tel" required aria-label="Votre téléphone"></label>
 <label class="field"><span>✉</span><input name="email" type="email" placeholder="Votre email (optionnel)" autocomplete="email" aria-label="Votre email (optionnel)"></label>
@@ -27,38 +27,6 @@
 <p class="email-note">Écrivez-nous : <a href="mailto:verdellet.automobiles@outlook.com">verdellet.automobiles@outlook.com</a></p></aside></section>
 <section class="trust-strip"><div class="trust-item"><span class="trust-icon pin">●</span><p><strong>Basé à La Table (73110)</strong><br>Savoie</p></div><div class="trust-item"><span class="trust-icon mountain">⌁</span><p>Intervention en Savoie,<br>Haute-Savoie et alentours<br>(≈ 150 km)</p></div><div class="trust-item"><span class="trust-icon shield">✓</span><p>Transparence<br>et confiance</p></div></section></main>
 <footer><span class="footer-line"></span><strong>VERDELLET AUTOMOBILES</strong><span>•</span><span>La Table – 73110 – Savoie</span><span class="footer-line"></span></footer>
-<script>
-(function(){
-  const form=document.getElementById('contact-form');
-  if(!form)return;
-  const button=form.querySelector('button[type="submit"]');
-  const status=document.getElementById('form-status');
-  form.addEventListener('submit',async function(event){
-    event.preventDefault();
-    if(!form.reportValidity())return;
-    button.disabled=true;
-    button.textContent='Envoi en cours…';
-    status.textContent='';
-    try{
-      const payload=Object.fromEntries(new FormData(form).entries());
-      const response=await fetch(form.action,{
-        method:'POST',
-        headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify(payload)
-      });
-      const result=await response.json();
-      if(response.ok && (result.success===true || result.success==='true')){
-        window.location.href='https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/merci.html';
-      }else{
-        throw new Error(result.message || 'Le service de formulaire a refusé la demande.');
-      }
-    }catch(error){
-      status.textContent='Impossible d’envoyer le message pour le moment. Vous pouvez nous écrire à verdellet.automobiles@outlook.com ou nous appeler au 06 12 20 07 06.';
-      button.disabled=false;
-      button.textContent='➤  Réessayer';
-    }
-  });
-})();
-</script>
+
 
 </body></html>
