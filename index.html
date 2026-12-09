@@ -18,15 +18,68 @@
 <article class="service-card"><img class="service-photo" src="assets/mandat.jpg" alt="Poignée de main symbolisant un accord"><div class="round-icon">🤝</div><div class="card-copy"><h2>Mandat automobile</h2><p>Confiez-nous la vente de votre voiture en toute sérénité.</p><a href="#contact">En savoir plus &nbsp;➜</a></div></article>
 <article class="service-card"><img class="service-photo" src="assets/location.jpg" alt="Clés de voiture"><div class="round-icon">🗝</div><div class="card-copy"><h2>Location de véhicules</h2><p>Louez facilement grâce à notre partenariat Getaround.</p><a href="#contact">Découvrir la location &nbsp;➜</a></div></article>
 </div><aside class="contact-panel" id="contact"><div class="contact-heading"><div class="speed-icon">◴</div><h2>Contactez-nous<br><strong>très rapidement !</strong></h2><p>Remplissez ce formulaire,<br>nous vous répondons dans les plus brefs délais.</p></div>
-<form id="contact-form" name="contact-verdellet" method="POST" action="https://formsubmit.co/verdellet.automobiles@outlook.com"><input type="hidden" name="_subject" value="Nouvelle demande depuis le site Verdellet Automobiles"><input type="hidden" name="_next" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/merci.html"><input type="hidden" name="_template" value="table"><input type="hidden" name="_url" value="https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/"><input type="text" name="_honey" style="display:none"><p class="hidden"><label>Ne pas remplir <input name="bot-field"></label></p>
-<label class="field"><span>♟</span><input name="nom" type="text" placeholder="Votre nom*" autocomplete="name" required aria-label="Votre nom"></label>
-<label class="field"><span>☎</span><input name="telephone" type="tel" placeholder="Votre téléphone*" autocomplete="tel" required aria-label="Votre téléphone"></label>
+<form id="contact-form" name="contact-verdellet" method="POST" action="https://api.web3forms.com/submit">
+<input type="hidden" name="access_key" value="ba9c05fc-9c5a-4d8d-a98b-d7cff3896b97">
+<input type="hidden" name="subject" value="Nouvelle demande depuis le site Verdellet Automobiles">
+<input type="hidden" name="from_name" value="Verdellet Automobiles">
+<input type="checkbox" name="botcheck" style="display:none">
+<label class="field"><span>♟</span><input name="name" type="text" placeholder="Votre nom*" autocomplete="name" required aria-label="Votre nom"></label>
+<label class="field"><span>☎</span><input name="phone" type="tel" placeholder="Votre téléphone*" autocomplete="tel" required aria-label="Votre téléphone"></label>
 <label class="field"><span>✉</span><input name="email" type="email" placeholder="Votre email (optionnel)" autocomplete="email" aria-label="Votre email (optionnel)"></label>
 <label class="field"><span>▤</span><textarea name="message" placeholder="Votre message*" rows="2" required aria-label="Votre message"></textarea></label>
-<button class="submit-btn" type="submit">➤ &nbsp;Envoyer ma demande</button><p id="form-status" role="status" aria-live="polite" style="text-align:center;font-size:14px;margin:10px 0 0"></p></form>
+<button class="submit-btn" type="submit">➤ &nbsp;Envoyer ma demande</button>
+<p id="form-status" role="status" aria-live="polite" style="text-align:center;font-size:14px;margin:10px 0 0"></p>
+</form>
 <p class="email-note">Écrivez-nous : <a href="mailto:verdellet.automobiles@outlook.com">verdellet.automobiles@outlook.com</a></p></aside></section>
 <section class="trust-strip"><div class="trust-item"><span class="trust-icon pin">●</span><p><strong>Basé à La Table (73110)</strong><br>Savoie</p></div><div class="trust-item"><span class="trust-icon mountain">⌁</span><p>Intervention en Savoie,<br>Haute-Savoie et alentours<br>(≈ 150 km)</p></div><div class="trust-item"><span class="trust-icon shield">✓</span><p>Transparence<br>et confiance</p></div></section></main>
 <footer><span class="footer-line"></span><strong>VERDELLET AUTOMOBILES</strong><span>•</span><span>La Table – 73110 – Savoie</span><span class="footer-line"></span></footer>
 
 
+<script>
+(function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const status = document.getElementById('form-status');
+  const button = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const originalText = button.textContent;
+    button.disabled = true;
+    button.textContent = 'Envoi en cours…';
+    status.style.display = 'block';
+    status.style.color = '#333';
+    status.textContent = 'Transmission de votre demande…';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 20000);
+    try {
+      const payload = Object.fromEntries(new FormData(form).entries());
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: controller.signal
+      });
+      const result = await response.json();
+      if (response.ok && result.success === true) {
+        status.style.color = '#16733b';
+        status.textContent = 'Merci ! Votre demande a bien été envoyée. Nous vous recontacterons rapidement.';
+        form.reset();
+      } else {
+        status.style.color = '#b00020';
+        status.textContent = 'L’envoi n’a pas abouti : ' + (result.message || 'merci de réessayer ou de nous écrire directement.');
+      }
+    } catch (error) {
+      status.style.color = '#b00020';
+      status.textContent = error.name === 'AbortError'
+        ? 'Le service met trop de temps à répondre. Réessayez ou écrivez-nous directement à verdellet.automobiles@outlook.com.'
+        : 'Connexion impossible. Vérifiez votre connexion ou écrivez-nous à verdellet.automobiles@outlook.com.';
+    } finally {
+      clearTimeout(timeout);
+      button.disabled = false;
+      button.textContent = originalText;
+    }
+  });
+})();
+</script>
 </body></html>
