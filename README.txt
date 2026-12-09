@@ -1,0 +1,1 @@
+VERDELLET AUTOMOBILES V2\nDéposer à la racine du dépôt GitHub : index.html, styles.css, merci.html et le dossier assets/.\nFormulaire configuré pour Netlify Forms. Vérifier sa détection dans Netlify > Forms après déploiement.\nE-mail : verdellet.automobiles@outlook.com | Téléphone : 06 12 20 07 06\n
