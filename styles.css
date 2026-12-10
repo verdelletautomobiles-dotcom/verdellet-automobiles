@@ -69,3 +69,10 @@
 .legal-block a{color:#b90015;font-weight:700}
 .legal-back{display:inline-flex;margin-top:22px}
 @media(max-width:700px){.legal-main{padding:38px 20px 52px}.legal-intro{font-size:16px}.legal-block{padding:20px 0}.legal-block h2{font-size:21px}.legal-block p,.legal-block address{font-size:16px}footer .footer-line{display:none}}
+
+/* Liens de confidentialité près des formulaires */
+.privacy-note{font-size:13px;line-height:1.45;color:#666;text-align:center;margin:10px 16px 8px}
+.privacy-note a{color:#b90015;font-weight:700;text-underline-offset:2px}
+.legal-block ul{margin:8px 0 14px;padding-left:22px;color:#4b4d53;font-size:17px;line-height:1.6}
+.legal-block li{margin:0 0 8px}
+@media(max-width:700px){.legal-block ul{font-size:16px}}
