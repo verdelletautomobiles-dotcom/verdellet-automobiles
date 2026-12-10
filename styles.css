@@ -76,3 +76,8 @@
 .legal-block ul{margin:8px 0 14px;padding-left:22px;color:#4b4d53;font-size:17px;line-height:1.6}
 .legal-block li{margin:0 0 8px}
 @media(max-width:700px){.legal-block ul{font-size:16px}}
+
+/* Photos des véhicules de location */
+.rental-photo{height:205px;overflow:hidden;background:#e4e5e7}
+.rental-car-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:700px){.rental-photo{height:210px}}
