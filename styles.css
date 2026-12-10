@@ -21,3 +21,26 @@
 .mandate-contact-panel{width:100%;max-width:540px;margin:0 auto;text-align:left}
 .mandate-contact-section>.mandate-small{max-width:700px;margin:22px auto 0;font-size:14px;color:#777;line-height:1.45}
 @media(max-width:700px){.mandate-contact-section{padding:40px 18px}.mandate-contact-intro p{font-size:16px}}
+
+
+/* Page Location de véhicules */
+.rental-hero{background-image:linear-gradient(90deg,rgba(8,10,15,.88),rgba(8,10,15,.38)),url('assets/location.jpg');background-position:center 52%}
+.rental-options{max-width:1120px;margin:0 auto 54px;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rental-option{border:1px solid #e3e3e5;border-radius:17px;padding:30px;background:#fff;box-shadow:0 4px 14px #1519230b}
+.rental-option-dark{background:#202228;color:#fff;border-color:#202228}
+.rental-option-icon{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#f7e8ea;color:var(--red);font-size:30px;font-weight:900;margin-bottom:18px}
+.rental-option-dark .rental-option-icon{background:#3a2529;color:#ff5261}
+.rental-option h2{font-size:29px;line-height:1.05;margin:8px 0 12px;font-weight:900}
+.rental-option p{font-size:17px;line-height:1.5;color:#55565c;min-height:76px;margin:0 0 22px}
+.rental-option-dark p{color:#e0e0e2}
+.rental-fleet{background:#f5f5f6;padding:48px 24px 58px}
+.rental-fleet .mandate-section-heading{max-width:760px;margin:0 auto 28px}
+.rental-fleet .mandate-section-heading p{font-size:17px;color:#555;line-height:1.4;margin:0}
+.rental-fleet-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rental-car{background:#fff;border:1px solid #e4e4e6;border-radius:15px;overflow:hidden;box-shadow:0 4px 13px #10131b0b}
+.rental-photo-placeholder{height:205px;display:grid;place-items:center;background:linear-gradient(135deg,#e4e5e7,#cfd1d5);color:#666;letter-spacing:.16em;font-size:13px;font-weight:900}
+.rental-car-copy{padding:18px 20px 21px}
+.rental-car-copy h3{font-size:23px;margin:0 0 7px;font-weight:900}
+.rental-car-copy p{font-size:16px;line-height:1.4;color:#555;margin:0}
+@media(max-width:850px){.rental-fleet-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.rental-options{grid-template-columns:1fr;padding:0 16px;margin-bottom:38px}.rental-option{padding:24px}.rental-option h2{font-size:26px}.rental-option p{min-height:0}.rental-fleet{padding:38px 16px 44px}.rental-fleet-grid{grid-template-columns:1fr}.rental-photo-placeholder{height:190px}.rental-hero{background-position:60% center}}
