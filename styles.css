@@ -44,3 +44,14 @@
 .rental-car-copy p{font-size:16px;line-height:1.4;color:#555;margin:0}
 @media(max-width:850px){.rental-fleet-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.rental-options{grid-template-columns:1fr;padding:0 16px;margin-bottom:38px}.rental-option{padding:24px}.rental-option h2{font-size:26px}.rental-option p{min-height:0}.rental-fleet{padding:38px 16px 44px}.rental-fleet-grid{grid-template-columns:1fr}.rental-photo-placeholder{height:190px}.rental-hero{background-position:60% center}}
+
+
+/* Page Achat / revente */
+.resale-hero{background-image:linear-gradient(90deg,rgba(8,10,15,.88),rgba(8,10,15,.38)),url('assets/achat-vente.jpg');background-position:center 50%}
+.resale-highlight{max-width:1080px;margin:0 auto;padding:48px 24px 58px;display:flex;align-items:center;gap:32px}
+.resale-highlight-mark{flex:0 0 112px;height:112px;border-radius:50%;display:grid;place-items:center;background:#202228;color:#fff;border:5px solid #eee;outline:3px solid var(--red);font-family:'Barlow Condensed',sans-serif;font-size:40px;font-weight:900;font-style:italic}
+.resale-highlight-copy{flex:1}
+.resale-highlight-copy h2{font-size:clamp(28px,3.3vw,38px);line-height:1.08;margin:8px 0 12px;font-weight:900}
+.resale-highlight-copy p{font-size:18px;line-height:1.5;color:#505159;margin:0 0 20px}
+.resale-steps{background:#f5f5f6;padding:48px max(24px,calc((100% - 1220px)/2)) 56px}
+@media(max-width:700px){.resale-highlight{padding:38px 22px 44px;flex-direction:column;text-align:center}.resale-highlight-mark{flex-basis:auto;width:92px;height:92px;font-size:34px}.resale-steps{padding:38px 16px 42px}}
