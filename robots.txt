@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://verdelletautomobiles-dotcom.github.io/verdellet-automobiles/sitemap.xml
